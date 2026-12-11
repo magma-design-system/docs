@@ -22,7 +22,7 @@
   },
   "dependencies": {
     "@astrojs/markdown-satteri": "0.5.0",
-    "@astrojs/starlight": "0.43.2",
+    "@astrojs/starlight": "0.43.3",
     "@fontsource/karla": "5.3.1",
     "@fontsource/merriweather": "5.3.1",
     "@fontsource/roboto": "5.3.1",
